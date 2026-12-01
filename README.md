@@ -2,7 +2,7 @@
 
 **Student:** Matt Senoc
 
-**Figma design:** PASTE_FIGMA_LINK_HERE
+**Figma design:** https://www.figma.com/make/dsmgMBGM8uYBRo7xEpJFn9/Atrium-Sign-In?t=APX8EjC6ZGwwbD83-20&fullscreen=1
 
 **Demo recording:** [demo/recording.mp4](demo/recording.mp4)
 
